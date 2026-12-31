@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="infrangible_customer_group_price_preview_offers">
+        <observer name="infrangible_customergrouppurchase" instance="Infrangible\CustomerGroupPurchase\Observer\PricePreviewOffers"/>
+    </event>
+    <event name="sales_order_creditmemo_save_after">
+        <observer name="infrangible_customergrouppurchase" instance="Infrangible\CustomerGroupPurchase\Observer\OrderRefunded"/>
+    </event>
+    <event name="sales_order_invoice_save_after">
+        <observer name="infrangible_customergrouppurchase" instance="Infrangible\CustomerGroupPurchase\Observer\InvoicePaid"/>
+    </event>
+    <event name="sales_order_place_after">
+        <observer name="infrangible_customergrouppurchase" instance="Infrangible\CustomerGroupPurchase\Observer\OrderPlaced"/>
+    </event>
+</config>

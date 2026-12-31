@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase" title="Customer Group Purchases" translate="title" module="Infrangible_CustomerGroupPurchase" sortOrder="1140" resource="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase" parent="Infrangible_Foundation::menu"/>
+        <add id="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase_rules" title="Manage Rules" translate="title" module="Infrangible_CustomerGroupPurchase" sortOrder="10" resource="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase" action="infrangible_customergrouppurchase/rule/index" parent="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase"/>
+        <add id="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase_purchases" title="Purchases" translate="title" module="Infrangible_CustomerGroupPurchase" sortOrder="20" resource="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase" action="infrangible_customergrouppurchase/purchase/index" parent="Infrangible_CustomerGroupPurchase::infrangible_customergrouppurchase"/>
+    </menu>
+</config>
