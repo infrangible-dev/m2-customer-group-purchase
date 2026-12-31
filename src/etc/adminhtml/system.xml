@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="task_customer_group_expiry" translate="label" type="text" sortOrder="1350" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Customer Group Purchases</label>
+            <tab>tasks</tab>
+            <resource>Infrangible_CustomerGroupPurchase::config_infrangible_customergrouppurchase</resource>
+            <group id="execution" translate="label" type="text" sortOrder="50" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>Execution</label>
+                <field id="cron_expression" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                    <label>Cron Expression</label>
+                    <backend_model>Infrangible\CustomerGroupPurchase\Task\Cron\Execution\Expiry</backend_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
